@@ -1,1 +1,2 @@
 # js-jouney
+js-journey
